@@ -1,0 +1,8 @@
+streamlit
+requests
+google-auth
+gspread
+Pillow
+numpy
+opencv-python-headless
+pytesseract
